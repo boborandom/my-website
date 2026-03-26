@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neo Motaung | Data & Insights</title>
+  <style>
+    /*–– Reset & basics ––*/
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Segoe UI', sans-serif; color:#333; line-height:1.6; }
+
+    /*–– Navbar ––*/
+    nav {
+      position: fixed; top:0; width:100%; background:#ffffffcc;
+      backdrop-filter: blur(8px); box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      display:flex; justify-content:center; padding:0.8rem 0; z-index:100;
+    }
+    nav a {
+      color:#00552E; margin:0 1rem; text-decoration:none; font-weight:600;
+      transition:color .2s;
+    }
+    nav a:hover { color:#014f29; }
+
+    /*–– Header ––*/
+    header {
+      background: linear-gradient(135deg, #e0f2e9, #f9f9f9);
+      padding:8rem 1rem 4rem; text-align:center;
+    }
+    .profile-pic {
+      width:240px; height:240px; border-radius:50%;
+      border:5px solid #00552E; object-fit:cover; margin-bottom:1rem;
+      transition: transform .3s;
+    }
+    .profile-pic:hover { transform: scale(1.05); }
+    header h1 { font-size:2.8rem; color:#00552E; }
+    header p { font-size:1.2rem; margin-top:0.5rem; }
+
+    /*–– Section styling ––*/
+    section { padding:4rem 1rem; max-width:900px; margin:auto; }
+    section:nth-of-type(even) { background:#f7f7f7; }
+    h2 {
+      font-size:2.2rem; color:#00552E; margin-bottom:1rem; position: relative;
+    }
+    h2::after {
+      content:""; width:50px; height:4px; background:#00552E;
+      position:absolute; left:0; bottom:-8px; border-radius:2px;
+    }
+
+    /*–– Projects ––*/
+    .projects {
+      display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+      gap:2rem;
+    }
+    .project {
+      background:#fff; border-radius:10px; overflow:hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform .3s;
+    }
+    .project:hover { transform: translateY(-6px); }
+    .project img { width:100%; height:160px; object-fit:cover; }
+    .project-content { padding:1rem; }
+    .project-content h3 { margin-bottom:0.5rem; color:#00552E; }
+    .project-content h3 a { text-decoration:none; color:#00552E; }
+    .project-content h3 a:hover { text-decoration:underline; }
+    .project-content p { font-size:0.95rem; }
+
+    /*–– Skills ––*/
+    .skills { display:flex; flex-wrap:wrap; gap:10px; }
+    .skill {
+      background:#e0f2e9; padding:0.6rem 1rem; border-radius:5px;
+      font-size:0.9rem; transition: background .2s;
+    }
+    .skill:hover { background:#c8e8da; }
+
+    /*–– Certifications ––*/
+    .cert-list { list-style:none; display:grid; grid-auto-flow:row; gap:1rem; padding:0; }
+    .cert-list li {
+      display:flex; align-items:center; background:#fff; padding:0.8rem;
+      border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+    .cert-list img {
+      height:50px; margin-right:1rem; object-fit:contain;
+    }
+    .cert-list a {
+      color:#00552E; text-decoration:none; font-weight:500;
+    }
+    .cert-list a:hover { text-decoration:underline; }
+
+    /*–– Contact Form ––*/
+    .contact-form { background:#fff; padding:2rem; border-radius:10px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+    .contact-form label { display:block; margin-top:1rem; font-weight:600; }
+    .contact-form input,
+    .contact-form textarea {
+      width:100%; padding:0.7rem; margin-top:0.3rem;
+      border:1px solid #ccc; border-radius:5px; font-size:1rem;
+    }
+    .contact-form button {
+      margin-top:1.5rem; padding:0.8rem 1.5rem; background:#00552E;
+      color:#fff; border:none; border-radius:5px; cursor:pointer;
+      font-size:1rem; transition: background .2s;
+    }
+    .contact-form button:hover { background:#014f29; }
+
+    /*–– Contact Info ––*/
+    .contact-info {
+      margin-top:2rem; background:none; box-shadow:none;
+    }
+    .contact-info p { margin:0.5rem 0; font-size:1rem; }
+
+    /*–– Footer ––*/
+    footer { text-align:center; padding:2rem 1rem; font-size:0.9rem; color:#666; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#certs">Certifications</a>
+    <a href="#getintouch">Get In Touch</a>
+    <a href="#contact-info">Contact</a>
+  </nav>
+
+  <!-- HEADER -->
+  <header id="top">
+    <img src="https://i.imgur.com/lPPnFJQ.jpeg" alt="Neo Motaung" class="profile-pic" />
+    <h1>Neo Motaung</h1>
+    <p>Turning Data into Stories & Smart Decisions</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a data enthusiast who loves uncovering patterns and crafting insights.
+      With hands‑on experience in real‑world analytics projects and a passion
+      for continuous learning, I’m ready to bring clarity and innovation to your team.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://i.imgur.com/Zed65Fu.jpeg" alt="Twitter Sentiment Classification">
+        <div class="project-content">
+          <h3>
+            <a href="https://github.com/boborandom/Twitter-Sentiment-Classification" target="_blank">
+              Twitter Sentiment Classification
+            </a>
+          </h3>
+          <p>Developed a Machine Learning model that achieved 85% accuracy in classifying users' beliefs about climate change based on novel tweet data, processing over 5,000 tweets.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://i.imgur.com/s3vVfsb.jpeg" alt="Insurance Fraud Detection">
+        <div class="project-content">
+          <h3>
+            <a href="https://github.com/boborandom/Insurance" target="_blank">
+              Insurance Fraud Detection
+            </a>
+          </h3>
+          <p>Analysed an insurance claims dataset, visualised insights, built predictive models, and extracted meaningful insights to share with stakeholders.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://i.imgur.com/dEZiWrH.jpeg" alt="Movie Recommendation">
+        <div class="project-content">
+          <h3>
+            <a href="https://github.com/boborandom/Movie-Recommendation" target="_blank">
+              Movie Recommendation
+            </a>
+          </h3>
+          <p>Constructed a recommendation algorithm using content-based and collaborative filtering techniques, which improved prediction accuracy by 20%.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://i.imgur.com/n64OmLA.jpeg" alt="Spain Electricity Shortfall">
+        <div class="project-content">
+          <h3>
+            <a href="https://github.com/boborandom/Spain-Electricity-Shortfall-" target="_blank">
+              Spain Electricity Shortfall
+            </a>
+          </h3>
+          <p>Modeled the energy shortfall between fossil fuels and renewable sources for Spain, providing insights that projected a 10% reduction in shortfall.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://i.imgur.com/qk1PzeD.png" alt="South African Language Identification">
+        <div class="project-content">
+          <h3>
+            <!-- Add the correct GitHub URL below once available -->
+            South African Language Identification
+          </h3>
+          <p>Developed a language identification system capable of accurately classifying text in any of South Africa's 11 official languages with 95% accuracy, processing over 10,000 text samples.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">Statistical Analysis</div>
+      <div class="skill">Data Science</div>
+      <div class="skill">Python Programming</div>
+      <div class="skill">Machine Learning</div>
+      <div class="skill">Data Visualization</div>
+      <div class="skill">MS Office Suite</div>
+      <div class="skill">Google Suite</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Power BI</div>
+      <div class="skill">Data Cleansing</div>
+    </div>
+  </section>
+
+    <!-- CERTIFICATIONS -->
+  <style>
+    /* Ensure all cert logos are exactly 50×50px and centered */
+    .cert-list img {
+      width: 50px;
+      height: 50px;
+      object-fit: contain;
+      margin-right: 1rem;
+    }
+  </style>
+
+  <section id="certs">
+    <h2>Certifications</h2>
+    <ul class="cert-list">
+      <li>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS Logo">
+        <a href="https://www.credly.com/badges/a5b15e4a-79f0-4ed9-8679-da1045419c65/public_url" target="_blank">
+          AWS Certified Cloud Practitioner
+        </a>
+      </li>
+      <li>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg" alt="SAP Logo">
+        <a href="https://www.coursera.org/account/accomplishments/specialization/1CLEOYYFV93N" target="_blank">
+          SAP Technology Consultant
+        </a>
+      </li>
+      <li>
+        <img src="https://i.imgur.com/wV6Ft31.png" alt="ALX Logo">
+        <a href="https://drive.google.com/file/d/1GcT44j4b6q30sngAxbZGuK45vGwyaOuB/view" target="_blank">
+          ALX AI Career Essentials
+        </a>
+      </li>
+      <li>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft Logo">
+        <a href="https://www.coursera.org/account/accomplishments/specialization/GDTGOTZLUY5N" target="_blank">
+          Microsoft 365 Fundamentals
+        </a>
+      </li>
+      <li>
+        <img src="https://i.imgur.com/DMcW94r.jpeg" alt="Explore AI Logo">
+        <a href="https://drive.google.com/file/d/15ySzl684YJfvfkpC0RjryJpJAyU0VtaN/view?usp=drive_link" target="_blank">
+          Explore AI Academy — Data Science Practitioner (NQF 5)
+        </a>
+      </li>
+      <li>
+        <img src="https://i.ibb.co/5hsPFfnK/kisspng-essec-business-school-master-of-business-administr-guide-5b14da35e9d3e7-71926099152809323795.webp" alt="ESSEC Logo">
+        <a href="https://www.coursera.org/account/accomplishments/specialization/THKGUEICUIPB" target="_blank">
+          ESSEC Business School — Negotiation, Mediation and Conflict Resolution
+        </a>
+      </li>
+      <li>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM Logo">
+        <a href="https://www.credly.com/badges/cbe3ca37-50c3-4979-baec-758df5917a85/linked_in_profile" target="_blank">
+          IBM — Python for Data Science and AI
+        </a>
+      </li>
+      <li>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/University_of_Minnesota_Logo.svg" alt="University of Minnesota Logo">
+        <a href="https://www.coursera.org/account/accomplishments/specialization/NFD761XPII6D" target="_blank">
+          University of Minnesota — Software Testing and Automation
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- GET IN TOUCH -->
+  <section id="getintouch">
+    <h2>Get In Touch</h2>
+    <form id="contactForm" class="contact-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Your email" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Your phone number" />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- CONTACT INFO -->
+  <section id="contact-info">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p><strong>Email:</strong> <a href="mailto:neomotaung70@gmail.com">neomotaung70@gmail.com</a></p>
+      <p><strong>Phone:</strong> 0635632329</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Neo Motaung
+  </footer>
+
+  <!-- Mailto JS Handler -->
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name    = encodeURIComponent(this.name.value);
+      const email   = encodeURIComponent(this.email.value);
+      const phone   = encodeURIComponent(this.phone.value);
+      const message = encodeURIComponent(this.message.value.replace(/\n/g, '%0D%0A'));
+      const subject = `New message from ${name}`;
+      const body    = `Name: ${name}%0D%0AEmail: ${email}%0D%0APhone: ${phone}%0D%0A%0D%0AMessage:%0D%0A${message}`;
+      window.location.href = `mailto:neomotaung70@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+
+</body>
+</html>
